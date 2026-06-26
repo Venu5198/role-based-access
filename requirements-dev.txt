@@ -1,0 +1,15 @@
+-r requirements.txt
+
+# ─── Testing ─────────────────────────────────────────────────────────────────
+pytest==8.3.4
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0
+httpx==0.28.1
+aiosqlite==0.20.0     # In-memory SQLite for fast test isolation
+
+# ─── Linting & Formatting ────────────────────────────────────────────────────
+ruff==0.8.4
+mypy==1.13.0
+
+# ─── Dev Utilities ───────────────────────────────────────────────────────────
+faker==33.1.0
